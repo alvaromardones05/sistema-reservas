@@ -1,0 +1,191 @@
+.settings-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+@media (max-width: 860px) {
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.settings-card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.settings-card h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.15rem;
+    color: #111827;
+}
+
+.card-subtitle {
+    margin: 0 0 1.25rem;
+    font-size: 0.88rem;
+    color: #6b7280;
+}
+
+/* Nuevo servicio */
+.new-service-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 1.25rem;
+}
+
+.service-inputs-row {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.service-inputs-row input {
+    padding: 0.55rem 0.7rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.service-inputs-row input[type='number'] {
+    max-width: 110px;
+}
+
+.btn-add {
+    padding: 0.55rem 1rem;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background-color: #1d4ed8;
+}
+
+/* Lista de servicios */
+.services-admin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.service-admin-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.85rem 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    gap: 0.75rem;
+}
+
+.service-admin-item.inactive {
+    opacity: 0.55;
+    background-color: #f9fafb;
+}
+
+.service-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.btn-small {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.btn-small:hover {
+    background: #f3f4f6;
+}
+
+.btn-small.danger {
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.btn-small.danger:hover {
+    background: #fef2f2;
+}
+
+/* Horarios semanales */
+.schedules-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.schedule-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.65rem 0.75rem;
+    background-color: #f9fafb;
+    border-radius: 8px;
+    gap: 0.75rem;
+}
+
+.day-name {
+    width: 90px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #1f2937;
+}
+
+.closed-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+    color: #4b5563;
+    cursor: pointer;
+}
+
+.hours-inputs {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.hours-inputs input[type='time'] {
+    padding: 0.35rem 0.5rem;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 0.88rem;
+}
+
+.closed-label {
+    font-size: 0.85rem;
+    color: #9ca3af;
+    font-style: italic;
+}
+
+.btn-save-schedules {
+    margin-top: 0.75rem;
+    padding: 0.75rem;
+    background-color: #16a34a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-save-schedules:hover:not(:disabled) {
+    background-color: #15803d;
+}

@@ -1,0 +1,423 @@
+.booking-page {
+    min-height: 100vh;
+    background-color: #f3f4f6;
+    padding: 2rem 1rem;
+}
+
+.booking-container {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.business-header {
+    background: #ffffff;
+    padding: 1.75rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.business-header h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.6rem;
+    color: #111827;
+}
+
+.business-desc {
+    margin: 0 0 1rem;
+    color: #4b5563;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.business-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.88rem;
+    color: #6b7280;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.booking-step {
+    background: #ffffff;
+    padding: 1.75rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.booking-step h2 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: #111827;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+/* Tarjetas de servicios */
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.service-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    text-align: left;
+    padding: 1rem 1.25rem;
+    background: #ffffff;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s;
+}
+
+.service-option:hover {
+    border-color: #93c5fd;
+    background-color: #f8fafc;
+}
+
+.service-option.active {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
+
+.service-info strong {
+    display: block;
+    font-size: 1rem;
+    color: #111827;
+}
+
+.service-info p {
+    margin: 0.25rem 0 0;
+    font-size: 0.86rem;
+    color: #6b7280;
+}
+
+.service-price-tag {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    white-space: nowrap;
+}
+
+.service-price-tag .price {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #111827;
+}
+
+.service-price-tag .duration {
+    font-size: 0.82rem;
+    color: #6b7280;
+}
+
+/* Fecha y bloques horarios */
+.date-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    max-width: 220px;
+}
+
+.date-field label,
+.slots-container > label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.date-field input[type='date'] {
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.slots-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+}
+
+.slots-status {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #6b7280;
+    padding: 0.75rem;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+.slots-status.empty {
+    color: #991b1b;
+    background: #fef2f2;
+}
+
+.slots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+    gap: 0.6rem;
+}
+
+.slot-btn {
+    padding: 0.65rem 0.5rem;
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #1f2937;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.slot-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.slot-btn.active {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+/* Resumen y formulario final */
+.summary-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    font-size: 0.92rem;
+}
+
+.fields-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+@media (max-width: 540px) {
+    .fields-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.form-group label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.error-text {
+    font-size: 0.82rem;
+    color: #dc2626;
+}
+
+.btn-confirm {
+    margin-top: 0.5rem;
+    padding: 0.85rem;
+    background-color: #16a34a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.btn-confirm:hover:not(:disabled) {
+    background-color: #15803d;
+}
+
+.btn-confirm:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* Estilos del comprobante (Confirmation.jsx) */
+.confirmation-card {
+    align-items: center;
+    text-align: center;
+    padding: 2.25rem 1.75rem;
+}
+
+.confirmation-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #dcfce7;
+    color: #16a34a;
+    font-size: 1.75rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirmation-icon.cancelled {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.confirmation-header h1 {
+    margin: 0.25rem 0 0.4rem;
+    font-size: 1.45rem;
+    color: #111827;
+}
+
+.confirmation-header p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: #6b7280;
+}
+
+.receipt-box {
+    width: 100%;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: left;
+    margin-top: 0.5rem;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.92rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px dashed #e5e7eb;
+}
+
+.receipt-row span {
+    color: #6b7280;
+}
+
+.receipt-row strong {
+    color: #111827;
+    text-align: right;
+}
+
+.receipt-row.total {
+    border-bottom: none;
+    padding-bottom: 0;
+    padding-top: 0.25rem;
+    font-size: 1rem;
+}
+
+.receipt-row.total strong {
+    color: #16a34a;
+    font-size: 1.1rem;
+}
+
+.location-info {
+    width: 100%;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: left;
+    font-size: 0.88rem;
+    color: #1e3a8a;
+}
+
+.location-info p {
+    margin: 0.35rem 0 0;
+}
+
+.confirmation-actions {
+    margin-top: 0.75rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 0.7rem 1.25rem;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    color: #374151;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.15s;
+}
+
+.btn-secondary:hover {
+    background-color: #f3f4f6;
+}
+
+.btn-cancel-booking {
+    padding: 0.7rem 1.25rem;
+    background-color: #ffffff;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    color: #dc2626;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.btn-cancel-booking:hover:not(:disabled) {
+    background-color: #fef2f2;
+}
+
+.btn-cancel-booking:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
